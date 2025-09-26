@@ -1,0 +1,185 @@
+body{
+      margin: 0; padding: 0;
+      background-image: url(img/pic.avif);
+      
+}
+
+.d1{
+    background: linear-gradient(to right,#e6ff00 50%, #0f1b2b 50%);
+    height: 10px; width: 100%;  
+}
+
+
+
+
+a{
+    padding: 10px;
+    font-size:12px;
+    font-family: sans-serif;
+    color: white;
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+a:hover{
+    color: #e6ff00;
+}
+
+
+.x{
+    color: #e6ff00;
+}
+
+
+.head2{
+    border-bottom:5px solid  #e6ff00;
+    display: flex;
+    
+    
+}
+
+h1{
+    margin-left: 30px;
+    font-family: sans-serif;
+    font-weight: bolder;
+}
+
+.h1{
+    border: 0px solid black;
+    width: 320px;
+}
+
+#a1{
+    color: grey;
+    padding: 20px;
+    font-weight: bold;
+    font-size: 15px;
+    
+}
+
+#a1:hover{
+    padding: 10px;
+    background-color: #e6ff00;
+    color: #0f1b2b;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#a2{
+    color: #e6ff00;
+    padding: 20px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+#a2:hover{
+           padding: 10px;
+    background-color: #e6ff00;
+    color: #0f1b2b;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.links{
+    border: 0px solid blue;
+    padding: 20px;
+    margin-left: 60px;
+    width: 920px;
+    
+}
+
+li{
+    display: inline;
+    list-style: none;
+}
+
+.profile{
+    border: 0px solid black;
+    clip-path: polygon(40px 0,100% 0,100% 100%,0% 100%);
+    width: 220px;
+    background-color: #e6ff00;
+    text-align: center;
+    margin-left: 150px;
+}
+
+#p{
+    font-size: 50px;
+}
+
+#login{
+    color: grey;
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+#login:hover{
+    color: #0f1b2b;
+}
+
+
+
+
+
+.x{
+    color: #e6ff00;
+}
+
+
+.h2{
+     text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+
+.cont img{
+    height: 100%;
+    width:10%;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #e6ff00;
+    transition: all ease-in-out 0.5s;
+}
+
+.cont img:hover{
+    width: 100%;
+    cursor: pointer;
+    box-shadow: 0 0 20px #e6ff00;
+}
+
+.cont{
+    width:70%;
+    height: 450px;
+    margin: 70px 0 0 200px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+
+}   
+
+.btn{
+    display: flex;
+    justify-content: center;
+}
+
+button{
+    width: 220px; height: 50px;
+    margin-top: 10px;
+    font-weight: bold;
+    font-family: sans-serif;
+    border: none;
+    background-color: #0f1b2b;
+    color: #e6ff00;
+    transition: 0.5s;
+    
+}
+
+button:hover{
+    box-shadow: 0 0 25px #e6ff00;
+}
+
+#sub{
+    color: #e6ff00;
+    text-decoration: none;
+}

@@ -1,0 +1,152 @@
+body{
+   margin: 0; padding: 0;
+   background-image:url(img/pic4.avif);
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+   box-sizing: border-box;
+   height: 600px;
+}
+
+.d1{
+    background: linear-gradient(to right,#e6ff00 50%, #0f1b2b 50%);
+    height: 10px; width: 100%;  
+}
+
+
+.i{
+    border: 3px solid #e6ff00;
+     margin-top: 10px;
+    margin-left: 20px;
+    text-align: center;
+    width: 70px;
+}
+#hi{
+     text-decoration: none;
+     color: #0f1b2b;
+}
+
+i{
+   color: #0f1b2b;
+}
+
+
+.x{
+    color: #e6ff00;
+}
+
+.cont{
+    border: px solid black;
+    width: 40%; height:550px;
+    margin:auto;
+    padding: 30px;
+} 
+
+fieldset{
+    border: 0px solid #0f1b2b;
+    width: 30%; height: 500px;
+    text-align: center;
+    font-size: 40px;
+    font-family: sans-serif;
+    font-weight: bold;
+    border-radius: 20px;
+    margin: auto; margin-top: 10px;
+    color: #e6ff00;
+    background-color: #0f1b2b;
+    box-shadow: 0 0 35px #0a1320;
+}
+
+legend{
+    letter-spacing: 1px;
+}
+
+.box1{
+    border: 1px solid red;
+   
+}
+
+.h1{
+     text-align: center;
+     font-size: 30px;
+     font-family: sans-serif;
+     font-weight: bold;
+     color: #0f1b2b;
+}
+
+.t,.p{
+    margin-right: 490px;
+    margin-bottom: 23px;
+     font-size: 15px;
+}
+
+.r{
+    margin-right: 300px;
+     font-size: 15px;
+}
+
+a{
+     font-size: 15px;
+     text-decoration: none;
+
+}
+
+p{
+     font-size: 15px;
+}
+
+
+.user{
+    margin-bottom: 30px
+}
+
+#tt,#pp{
+     width:100%; height: 35px;
+     border-radius: 10px;
+     border: 2px solid #e6ff00;
+     padding-left: 12px;
+
+    
+}
+
+
+input[type=text]:focus{
+     color: #0f1b2b;
+     box-shadow: 0 0 5px 3px #e6ff00;
+     outline: none;
+     padding-left: 12px;
+     
+}
+
+
+input[type=password]:focus{
+     background-color: white;
+     color: #0f1b2b;
+      box-shadow: 0 0 5px 3px #e6ff00;
+     outline: none;
+
+}
+
+.pass{
+     margin-bottom: 30px
+}
+
+.check{
+     margin-bottom: 30px
+}
+
+button{
+     width: 100%; height: 40px;
+     border-radius: 10px;
+     margin-bottom: 20px;
+     font-size: 17px;
+     font-weight: bolder;
+     font-family: sans-serif;
+     background-color: #e6ff00;
+     transition: 0.5s;
+}
+
+button:hover{
+     box-shadow: 0 0 25px #e6ff00;
+     cursor: pointer;
+}
+

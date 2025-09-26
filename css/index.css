@@ -1,0 +1,301 @@
+body{
+    margin: 0; padding: 0;
+
+} 
+
+.head{
+    border: 1px solid black;
+    display: flex;
+    justify-content: right;
+    background-color: black;
+}
+
+.base{
+    border: 0px solid red;
+    margin-right: 130px;
+}
+
+.media{
+    border: 0px solid blue;
+    width: 220px;
+}
+
+a{
+    padding: 10px;
+    font-size:12px;
+    font-family: sans-serif;
+    color: white;
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+a:hover{
+    color: #e6ff00;
+}
+
+
+.x{
+    color: #e6ff00;
+}
+
+
+.head2{
+    border-bottom:5px solid  #e6ff00;
+    display: flex;
+    
+    
+}
+
+h1{
+    margin-left: 30px;
+    font-family: sans-serif;
+    font-weight: bolder;
+}
+
+.h1{
+    border: 0px solid black;
+    width: 320px;
+}
+
+#a1{
+    color: grey;
+    padding: 20px;
+    font-weight: bold;
+    font-size: 15px;
+    
+}
+
+#a1:hover{
+    padding: 10px;
+    background-color: #e6ff00;
+    color: #0f1b2b;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#a2{
+    color: #e6ff00;
+    padding: 20px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+#a2:hover{
+           padding: 10px;
+    background-color: #e6ff00;
+    color: #0f1b2b;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.links{
+    border: 0px solid blue;
+    padding: 20px;
+    margin-left: 60px;
+    width: 920px;
+    
+}
+
+li{
+    display: inline;
+    list-style: none;
+}
+
+.profile{
+    border: 0px solid black;
+    clip-path: polygon(40px 0,100% 0,100% 100%,0% 100%);
+    width: 220px;
+    background-color: #e6ff00;
+    text-align: center;
+    margin-left: 150px;
+}
+
+#p{
+    font-size: 50px;
+}
+
+#login{
+    color: grey;
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+#login:hover{
+    color: #0f1b2b;
+}
+
+.sub{
+    border: 0px solid black;
+    width: 100%; height: 300px;
+    background-color: #0f1b2b;
+    display: flex;
+    
+}
+
+h2{
+    margin-top: 70px;
+    font-size: 35px;
+    font-family: sans-serif;
+    font-weight: bolder;
+    color: white;
+    
+}
+
+p{
+     font-family: sans-serif;
+    font-weight: bold;
+    color: white;
+}
+
+.h2{
+     border: 0px solid red;
+     width: 500px; height: 300px;
+     margin-left: 100px;
+     text-align: center;
+     box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+hr{
+    width: 120px;
+}
+
+button{
+    width: 220px; height: 40px;
+    border-radius: 30px;
+    border: none;
+    color: grey;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 17px;
+    background-color: #e6ff00;
+    transition: 0.5s;
+}
+
+#st{
+     font-family: sans-serif;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+#st:hover{
+    color: #0f1b2b;
+}
+
+button:hover{
+    box-shadow: 0 0 35px #e6ff00;
+    cursor: pointer;
+}
+
+.pic1{
+    background-image: url(img/pic1.jpg);
+    width: 400px; height: 300px;
+    margin-left: 440px;
+    clip-path: polygon(40px 0,100% 0,100% 100%,0% 100%);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.foot{
+    text-align: center;
+    border: 0px solid black;
+}
+
+.footer{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+h3{
+    font-size: 12px;
+    font-weight: bolder;
+    font-family: sans-serif;
+}
+
+.p2{
+    color: gray;
+    font-family: sans-serif;
+    font-weight: lighter;
+}
+
+.c1{
+    background-image:url(img/pic2.jpg);
+    width: 240px; height: 240px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 20px;
+    padding-left: 10px;
+}
+
+.c11{
+    border: 5px solid #e6ff00;
+    width: 220px; height: 220px;
+
+}
+
+.c111{
+    border: 1px solid white;
+    height:70px;
+    margin-top: 150px;
+    background-color: white;
+}
+
+.c2{
+    background-image:url(img/pic3.jpg);
+    width: 240px; height: 240px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 20px;
+    padding-left: 10px;
+}
+
+.c22{
+    border: 5px solid #e6ff00;
+    width: 220px; height: 220px;
+    
+}
+
+.c222{
+    border: 1px solid white;
+    height:70px;
+    margin-top: 150px;
+    background-color: white;
+}
+
+
+.c3{
+    background-image:url(img/pic4.avif);
+    width: 240px; height: 240px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 20px;
+    padding-left: 10px;
+}
+
+.c33{
+    border: 5px solid #e6ff00;
+    width: 220px; height: 220px;
+    
+}
+
+.c333{
+    border: 1px solid white;
+    height:70px;
+    margin-top: 150px;
+    background-color: white;
+}
+
+
+h4{
+    text-align: center;
+    font-family: sans-serif;
+}
+
+#a3{
+    color: black;
+}
+
+#a3:hover{
+       color: #e6ff00;
+}
